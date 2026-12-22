@@ -1,0 +1,42 @@
+{
+  "Jan": {
+    "count": 3,
+    "daily_density": {
+      "West": 0.0024162039,
+      "East": 0.0012835638
+    },
+    "peak_centers": [
+      "West"
+    ]
+  },
+  "Jun": {
+    "count": 1,
+    "daily_density": {
+      "West": 4.9e-09,
+      "East": 0.0013262912
+    },
+    "peak_centers": [
+      "East"
+    ]
+  },
+  "Sep-Oct": {
+    "count": 4,
+    "daily_density": {
+      "West": 0.0023115263,
+      "East": 5.38e-08
+    },
+    "peak_centers": [
+      "West"
+    ]
+  },
+  "Dec": {
+    "count": 2,
+    "daily_density": {
+      "West": 5.56e-08,
+      "East": 0.002265383
+    },
+    "peak_centers": [
+      "East"
+    ]
+  }
+}
